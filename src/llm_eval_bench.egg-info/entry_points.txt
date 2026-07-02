@@ -1,2 +1,0 @@
-[console_scripts]
-llm-eval-bench = llm_eval_bench.cli:main
