@@ -1,0 +1,13 @@
+
+[charts]
+matplotlib
+
+[datasets]
+datasets
+
+[embeddings]
+sentence-transformers
+
+[providers]
+anthropic
+openai

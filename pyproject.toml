@@ -1,0 +1,22 @@
+[project]
+name = "llm-eval-bench"
+version = "0.1.0"
+description = "A small, reproducible LLM & agent evaluation harness: dataset in, models run, multi-metric leaderboard out."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+embeddings = ["sentence-transformers"]
+providers = ["anthropic", "openai"]
+datasets = ["datasets"]
+charts = ["matplotlib"]
+
+[project.scripts]
+llm-eval-bench = "llm_eval_bench.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

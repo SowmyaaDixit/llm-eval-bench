@@ -1,0 +1,5 @@
+# Example run config (the CLI also works with flags only).
+data: data/sample_eval.jsonl
+models: [mock-good, mock-weak]   # add: claude, gpt (need SDK + API key)
+metrics: [exact_match, f1, rouge_l, similarity, judge]
+out: results

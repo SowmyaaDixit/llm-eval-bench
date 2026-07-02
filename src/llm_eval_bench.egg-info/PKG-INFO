@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: llm-eval-bench
+Version: 0.1.0
+Summary: A small, reproducible LLM & agent evaluation harness: dataset in, models run, multi-metric leaderboard out.
+Requires-Python: >=3.10
+Provides-Extra: embeddings
+Requires-Dist: sentence-transformers; extra == "embeddings"
+Provides-Extra: providers
+Requires-Dist: anthropic; extra == "providers"
+Requires-Dist: openai; extra == "providers"
+Provides-Extra: datasets
+Requires-Dist: datasets; extra == "datasets"
+Provides-Extra: charts
+Requires-Dist: matplotlib; extra == "charts"

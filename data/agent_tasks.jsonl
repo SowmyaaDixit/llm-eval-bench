@@ -1,0 +1,5 @@
+{"id": "1", "prompt": "A server handles 1200 requests/sec. How many in 5 minutes?", "reference": "360000"}
+{"id": "2", "prompt": "If 3 replicas each store 45 GB, what is total storage in GB?", "reference": "135"}
+{"id": "3", "prompt": "A pipeline drops 2% of 50000 events. How many are dropped?", "reference": "1000"}
+{"id": "4", "prompt": "Latency is 20ms per hop over 7 hops. Total ms?", "reference": "140"}
+{"id": "5", "prompt": "A cache holds 256 entries; 3 caches hold how many total?", "reference": "768"}

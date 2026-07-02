@@ -1,0 +1,5 @@
+# Core runs on the stdlib (zero deps). Install extras as you go:
+#   pip install sentence-transformers   # real semantic similarity
+#   pip install anthropic openai        # real model providers
+#   pip install datasets                # load HF benchmark slices
+#   pip install matplotlib pytest       # charts + tests
